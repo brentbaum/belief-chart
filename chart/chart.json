@@ -1,0 +1,11 @@
+{
+  "nodes": [],
+  "edges": [],
+  "open": [],
+  "calibration": {
+    "intention_phrase": null,
+    "match_signals": [],
+    "clash_signals": [],
+    "calibrated_on": null
+  }
+}
