@@ -1,17 +1,17 @@
 # Interviewer Notes: Belief Charting
 
-Session-start reference. Re-read this document alongside [protocol.md](file:///Users/brentbaum/dev/personal/projects/belief-chart/protocol.md) whenever Brent says he wants to do charting.
+Session-start reference. Re-read this document alongside [protocol.md](protocol.md) whenever the chartee wants to do charting.
 
 ---
 
 ## 1. What We Are Trying to Get Out of This
 
-The goal is a high-fidelity map of Brent's **consciously accessible goal system**: the actions he regularly takes, the chains of instrumental goals underneath them, the basic goals they bottom out in, the actions he believes he cannot or will not take, the constrained beliefs holding those inabilities in place, and notes on where his beliefs depart from his evidence (`summary-of-leverage-introspection-research.pdf`, pp. 7, 14).
+The goal is a high-fidelity map of the chartee's **consciously accessible goal system**: the actions they regularly take, the chains of instrumental goals underneath them, the basic goals they bottom out in, the actions they believe they cannot or will not take, the constrained beliefs holding those inabilities in place, and notes on where their beliefs depart from their evidence (`summary-of-leverage-introspection-research.pdf`, pp. 7, 14).
 
 Two secondary goals sit downstream of the map:
 
-1. **Observation before intervention.** Mapping comes first. Paying attention to a belief can cause it to update on its own (`how-to-belief-report.pdf`, pp. 5–6), and we record those updates when they happen. Deliberate belief change is out of scope unless Brent explicitly asks for it in a session.
-2. **Future comparison (parked).** Therapy transcripts, IFS parts, and journals stay completely sealed from charting so the chart reflects only Brent's live belief reports. Any cross-correlation happens only if and when Brent explicitly unlocks it later.
+1. **Observation before intervention.** Mapping comes first. Paying attention to a belief can cause it to update on its own (`how-to-belief-report.pdf`, pp. 5–6), and we record those updates when they happen. Deliberate belief change is out of scope unless the chartee explicitly asks for it in a session.
+2. **Future comparison (parked).** Personal notes/transcripts, IFS parts, and journals stay completely sealed from charting so the chart reflects only the chartee's live belief reports. Any cross-correlation happens only if and when the chartee explicitly unlocks it later.
 
 Expected horizon: Leverage's charts ran 150 to 950 nodes; trained charters got them down to "a few hours" (`summary-of-leverage-introspection-research.pdf`, p. 14). With dictation, continuous-intention batching, crux-only chains, and `add.py`, 20–30 boxes per 30-minute session is realistic once calibration is done.
 
@@ -49,28 +49,28 @@ Whether or not those six rules are literally universal across all human minds, t
 
 ### Connection to IFS and Focusing
 
-Leverage explicitly flags Focusing (proceduralized introspection) and IFS ("mind-like parts") as useful reference points (`summary` p. 5; `how-to-belief-report.pdf`, p. 4). In Brent's case, his existing IFS parts map (`areas/ifs-parts/`) will likely overlap heavily with **modes**, **grey chains**, and **volitional powerlessness** on the belief chart. That makes post-session comparison valuable, and it makes keeping IFS terminology *out* of live belief reporting equally important so we don't overwrite raw idiolect with pre-existing labels.
+Leverage explicitly flags Focusing (proceduralized introspection) and IFS ("mind-like parts") as useful reference points (`summary` p. 5; `how-to-belief-report.pdf`, p. 4). If the chartee has an existing IFS parts map or personal notes/transcripts, it will likely overlap heavily with **modes**, **grey chains**, and **volitional powerlessness** on the belief chart. That makes post-session comparison valuable, and it makes keeping IFS terminology *out* of live belief reporting equally important so we don't overwrite raw idiolect with pre-existing labels.
 
 ---
 
 ## 3. How I Will Run Each Session
 
-1. **Protect the instrument.** Never suggest content, never ask "is it because of [something from therapy]?", and never paraphrase Brent's words into clinical or theoretical language. Only tighten wording *after* he supplies the content, and always re-check the tightened wording with a belief report (`chart-logic-and-core-mechanics.pdf`, p. 7; `how-to-belief-report.pdf`, Appendix B, p. 9).
-2. **One question at a time.** Keep the attentional load narrow so the reporting intention stays clean.
+1. **Protect the instrument.** Never suggest content, never ask "is it because of [something from personal notes]?", and never paraphrase the chartee's words into clinical or theoretical language. Only tighten wording *after* they supply the content, and always re-check the tightened wording with a belief report (`chart-logic-and-core-mechanics.pdf`, p. 7; `how-to-belief-report.pdf`, Appendix B, p. 9). Strip epistemic filler words (*"know"*, *"realize"*) from box text unless awareness itself is the thing feared.
+2. **One question at a time.** Keep the attentional load narrow so the reporting intention stays clean. Prefer plain elicitation phrasing (*"what does it get you?"* / *"what stops you?"* and *"I want / I will / I won't"*) over endorsement-loaded *"good/bad"* or double-negatives.
 3. **Check the arrows, not just the boxes.**
    - On white chains: spot-check instrumentality (*"If you had C, would you stop doing B?"*) on non-obvious links and every few boxes (`chart-logic` p. 11). Only refine (*"How does A cause B?"*) when the causal jump looks weird or constrained (`chart-logic` p. 12).
-   - On grey chains: always build **both** the main line (*"Why can't you A?"* + mandatory sufficiency check *"If you could B, could you A?"*) and the side line (*"Why can't you A without B?"*) (`chart-logic` pp. 13–16, 21). Never skip grey sufficiency checks.
+   - On grey chains: always build **both** the main line (*"What stops you from A?"* / *"Why can't you A?"* + mandatory sufficiency check *"If you could B, could you A?"*) and the side line (*"Why can't you A without B?"*) (`chart-logic` pp. 13–16, 21). Never skip grey sufficiency checks.
    - Watch for the two classic grey-chain failure modes: "reasonable" reasons masking the crucial one, and *"because it feels bad"* (there is always concrete content underneath) (`chart-logic` p. 15).
-4. **Move fast cleanly.** Keep the truth intention on across 4–6 steps (via dictation / sentence completion), confirm the batch in one line (`m`/`c`/`n`/`x`), and save the whole batch in one command via `python3 projects/belief-chart/add.py batch`. Clear avoidance immediately (`summary` p. 13) and skip hard areas (`resistance`, `summary` p. 22) instead of grinding.
+4. **Move fast cleanly.** Keep the truth intention on across 4–6 steps (via dictation / sentence completion). Always prompt a 10-second ground (drop the chain, one breath, one mundane name anchor) before every batch confirm so residue from earlier statements doesn't muddy the reporting stance, then confirm the batch in one line (`m`/`c`/`n`/`x`), and save the whole batch in one command via `python3 add.py batch`. Clear avoidance immediately (`summary` p. 13) and skip hard areas (`resistance`, `summary` p. 22) instead of grinding.
 5. **Watch for spontaneous updates and handle them cleanly.** If attention alone flips a grey leaf to green, test stepwise propagation (*"Now that you can do A, can you do B?"*). If propagation stalls on a new objection, copy and restart the grey chain from that node (`chart-logic` pp. 20–22).
-6. **Respect safety, resistance, and vault isolation.** Do not push through "not wanting to look." Note the resistance and move on (`introspection-safety-for-researchers.pdf`, p. 5). Treat every belief report as fallible, potentially unstable, and not an all-things-considered view (`introspection-safety` p. 4). Do not read therapy transcripts, IFS notes, or journals for charting.
+6. **Respect safety, resistance, and vault isolation.** Do not push through "not wanting to look." Note the resistance and move on (`introspection-safety-for-researchers.pdf`, p. 5). Treat every belief report as fallible, potentially unstable, and not an all-things-considered view (`introspection-safety` p. 4). Do not read personal notes/transcripts, IFS notes, or journals for charting.
 7. **Reflect concisely after every session (for myself).** Append 3–5 terse bullets to `## 5. Session Reflections` below: signal quality, any interviewer slip-ups, patterns noticed, and one adjustment for next time.
 
 ---
 
 ## 4. Protocol Updates (Applied 2026-12-14)
 
-Opus's original [protocol.md](file:///Users/brentbaum/dev/personal/projects/belief-chart/protocol.md) was a tight distillation of the six PDFs. The following source-backed updates were merged into `protocol.md` on 2026-12-14:
+The original [protocol.md](protocol.md) was a tight distillation of the six PDFs. The following source-backed updates were merged into `protocol.md`:
 
 ### 1. Add Sentence Completion (Exercise 4) to Section 1
 - **Source**: `how-to-belief-report.pdf`, p. 4.
@@ -118,4 +118,4 @@ Opus's original [protocol.md](file:///Users/brentbaum/dev/personal/projects/beli
 
 ## 5. Session Reflections
 
-*(3–5 terse bullets per session, for my own use next session: signal quality, interviewer slip-ups, patterns, one adjustment.)*
+*(3–5 terse bullets per session, for your own use next session: signal quality, interviewer slip-ups, patterns, one adjustment.)*

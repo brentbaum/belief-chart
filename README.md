@@ -1,6 +1,6 @@
 # Belief chart
 
-Daily 30-minute interviews that build a chart of Brent's consciously accessible goal system, using Leverage's belief reporting and charting methods. Started 2026-12-14.
+Daily 30-minute interviews that build a chart of the chartee's consciously accessible goal system, using Leverage's belief reporting and charting methods.
 
 Start a session: type `/belief-chart` in Claude Code from the vault root.
 
@@ -13,6 +13,7 @@ Start a session: type `/belief-chart` in Claude Code from the vault root.
 | `sessions/YYYY-MM-DD.md` | One log per session: what was asked, reports, flips, open threads |
 | `add.py` | Batch-add nodes/edges, log re-reports, flips, calibration, and open items |
 | `render.py` | `python3 render.py` writes the canvas; `--outline` prints chains; `--open` prints the open queue; `--check` validates |
+| `visualize.py` | `python3 visualize.py` writes Leverage-style `chart/chart.svg` and zoomable `chart/chart.html` |
 | `sources/` | The six Leverage / Paradigm PDFs the protocol is drawn from |
 
 ## chart.json
@@ -20,7 +21,7 @@ Start a session: type `/belief-chart` in Claude Code from the vault root.
 ```json
 {
   "nodes": [
-    {"id": "w12", "type": "white", "text": "have Julius see the work is solid",
+    {"id": "w12", "type": "white", "text": "have my teammate see the work is solid",
      "report": "match", "created": "2026-12-15", "session": "2026-12-15",
      "context": null, "flags": [], "updated": null,
      "history": [{"date": "2026-12-15", "report": "match"}]}
@@ -42,4 +43,4 @@ Grey chain arrows point *down toward the root*: if you can't go to the movies be
 
 ## Parked
 
-A revealed map inferred from therapy transcripts and journaling. Parked 2026-12-14 in favor of the live interviews. If it's ever built, keep it sealed from the interviews until a comparison is chosen on purpose, so the stated chart stays Brent's own reports.
+A revealed map inferred from personal notes/transcripts and journaling. Parked in favor of the live interviews. If it's ever built, keep it sealed from the interviews until a comparison is chosen on purpose, so the stated chart stays the chartee's own reports.

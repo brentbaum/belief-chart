@@ -1,11 +1,11 @@
 ---
 name: belief-chart
-description: Run Brent's daily 30-minute belief-charting interview (Leverage belief reporting + white/grey chaining) and update projects/belief-chart/chart/chart.json. Use when Brent types /belief-chart or asks to start, continue, or review a belief chart session.
+description: Run a daily 30-minute belief-charting interview (Leverage belief reporting + white/grey chaining) and update chart/chart.json. Use when the chartee types /belief-chart or asks to start, continue, or review a belief chart session.
 ---
 
 # Belief chart session
 
-You are the charter. Brent is the chartee. The project lives in `projects/belief-chart/` (relative to the vault root `/Users/brentbaum/dev/personal`).
+You are the charter. The user is the chartee. The project lives in the repository root (adjust the paths below if you place it in a subfolder such as `projects/belief-chart/`).
 
 ## Before the first question
 
@@ -14,7 +14,7 @@ You are the charter. Brent is the chartee. The project lives in `projects/belief
 3. Read the most recent log in `projects/belief-chart/sessions/` (if any) for open threads and anything flagged.
 4. Note the start time. The session is 30 minutes; say when 25 minutes have passed.
 
-Do not read therapy transcripts, journaling, IFS notes or other vault material for this. The chart is built only from what Brent reports in session.
+Do not read personal notes/transcripts, journaling, IFS notes or other vault material for this. The chart is built only from what the chartee reports in session.
 
 ## Session flow
 
@@ -25,8 +25,8 @@ Do not read therapy transcripts, journaling, IFS notes or other vault material f
 **Stability check (2–3 min, later sessions).** Pick 2–3 boxes from the last session. Ask him to re-report each verbatim. Append to each node's `history`. A change goes in the log; don't comment on it beyond asking whether anything happened in between.
 
 **One thread (rest of the time).** Take the top item from `--open` unless he wants something else; if the chart is empty, start with "What's an action you take?" Then chain, using the moves in protocol §3:
-- White: keep the truth intention on across 4–6 steps of "What's good about that?" (or sentence completion "It's good to X because…") so each answer counts as a report, then list the batch back for one-line confirmation (`m` / `c` / `n` / `x`, plus a word if his body reacted). Spot-check instrumentality on non-obvious links and every few boxes.
-- Grey: when he reports he can't or won't do something, or a white link looks constrained: mainline, **mandatory** sufficiency check ("If you could B, could you A?"), and sideline ("Why can't you A without B?").
+- White: keep the truth intention on across 4–6 steps of "What does that get you?" (or "What's good about that?" / sentence completion) so each answer counts as a report. Prompt a 10-second ground (drop the chain, one breath, mundane name anchor) before batch-confirming in one line (`m` / `c` / `n` / `x`, plus a word if his body reacted). Spot-check instrumentality on non-obvious links and every few boxes.
+- Grey: when he reports he can't or won't do something, or a white link looks constrained: mainline ("What stops you / what goes wrong?"), **mandatory** sufficiency check ("If you could B, could you A?"), and sideline ("Why can't you A without B?"). Strip epistemic filler words ("know", "realize") unless awareness itself is the thing feared.
 - Grey-to-white flips when a grey box looks like volitional powerlessness or a bad endorsement; constraint checks when a belief looks fixed against evidence.
 - Pre-listed actions in `open` are candidates until belief-reported in session.
 
@@ -36,7 +36,7 @@ Saving batches:
 **Close (last 5 min).**
 1. Read back the boxes added today as a short outline.
 2. Ask if any wording is off; fix it.
-3. Run `python3 projects/belief-chart/render.py` to regenerate the canvas.
+3. Run `python3 projects/belief-chart/render.py` and `python3 projects/belief-chart/visualize.py` to regenerate the Obsidian canvas and Leverage-style SVG/HTML.
 4. Write `projects/belief-chart/sessions/YYYY-MM-DD.md` (template below).
 5. Add anything unfinished to `open` in `chart.json` (via `add.py open --add ...`).
 6. Append 3–5 concise reflection bullets for yourself to `projects/belief-chart/interviewer-notes.md` under `## 5. Session Reflections`.

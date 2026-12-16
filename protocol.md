@@ -28,7 +28,7 @@ Then tune the wording until it matches strongly.
 
 **Calibration (first session, then whenever reports feel unreliable):**
 - Object test: put an object in reach. Intend not to pick it up, then pick it up (clash). Intend to pick it up, then pick it up (match).
-- Name test: "My name is [someone else]" vs "My name is Brent".
+- Name test: "My name is [someone else]" vs "My name is [your name]".
 - Simple pairs: "I am sitting" / "I am not sitting", "I am standing" / "I am not standing".
 - Check: mundane statements mostly give expected results, and somewhere along the way you hit a few unexpected ones. Both are signs it's working.
 
@@ -70,14 +70,14 @@ Box text is always phrased as an action ("have it be that X knows I care", not "
 
 **White chaining** (actions → basic goals)
 - Start: "What's an action you take?" / "What's another action you take?" (or pull a candidate action pre-listed in `open`, which gets a belief report before committing).
-- Extend: hold the truth intention continuously across 4–6 steps of "What's good about that?" (or sentence completion "It's good to X because…") so each answer counts as a report, then confirm the batch right after the chain in one line (e.g. `m m c m`) before wording or context drifts. When the report is "X will happen" rather than "good to X": "What happens next?" / "For what purpose?"
+- Extend: hold the truth intention continuously across 4–6 steps of "What does that get you?" / "What's good about that?" (or sentence completion "It's good to X because…") so each answer counts as a report. Before confirming the batch, do a 10-second ground (drop the chain, one breath, one mundane name anchor) so residue from earlier statements doesn't muddy the reporting stance, then confirm the batch in one line (e.g. `m m c m`). When the report is "X will happen" rather than "good to X": "What happens next?" / "For what purpose?"
 - Check it's instrumental: spot-check "If you had C, would you stop doing B?" on non-obvious links and every few boxes (optional for obvious white links).
 - Refine an unclear link: "How does A cause B?" Only pause to refine when the mechanism isn't obvious; odd mechanisms often hide constraint or powerlessness.
 - Bottom out: keep asking "What's good about that?" until the answer is "it's just good". Confirm with a thought experiment: "Imagine you had that fully and permanently. Is there anything further it's for?"
 
 **Grey chaining** (what you won't or can't do)
 - Find one: "Do you have the ability to do that?" Then ask the same about the prerequisites.
-- Mainline: "What's bad about A?" / "Why can't you A?" gives B. Always run the sufficiency check: "If you could B, could you A?" (Never skip grey sufficiency checks; bad arrows break propagation later.)
+- Mainline: "What stops you from A?" / "What goes wrong if you A?" (or "What's bad about A?" / "Why can't you A?") gives B. Always run the sufficiency check: "If you could B, could you A?" (Never skip grey sufficiency checks; bad arrows break propagation later.) Strip epistemic filler words ("know", "realize") from box text unless awareness itself is the thing feared.
 - Sideline: "Why can't you A without B?" This surfaces the mechanism behind the believed necessity.
 - Watch for "reasonable" reasons standing in for the crucial one, and for "because it feels bad". There is always more under "feels bad".
 - Implied grey box: every white link A → B implies "won't do B without A". Probe it when a path looks constrained.
@@ -148,4 +148,4 @@ Coverage goal (from the source): a complete chart has every action you regularly
 
 ## 7. Vault isolation
 
-Do not read therapy transcripts, journaling, IFS notes, or other vault material for charting. The chart is built strictly from what Brent reports in live sessions. Any cross-correlation with vault material stays parked until Brent explicitly asks to unlock it.
+Do not read personal notes/transcripts, journaling, IFS notes, or other vault material for charting. The chart is built strictly from what the chartee reports in live sessions. Any cross-correlation with vault material stays parked until the chartee explicitly asks to unlock it.
