@@ -140,7 +140,7 @@ Watch over weeks:
 | 0–2 | Check-in: state, energy, anything acute. Skip or shorten if needed. |
 | 2–5 | Re-report 2–3 boxes from last session (stability check). First session: calibration instead, 10–15 min. |
 | 5–25 | One thread: pick from the open queue or start a new action. Chain it. |
-| 25–30 | Read back what was added, fix wording, save, render. Note open threads for tomorrow. Append a few concise bullets of interviewer reflection to `interviewer-notes.md` (for my own use next session). |
+| 25–30 | Read back what was added, fix wording, save, render (canvas, SVG/HTML via `visualize.py`, and an inline Leverage-style Mermaid diagram in the closing reply). Note open threads for tomorrow. Append a few concise bullets of interviewer reflection to `interviewer-notes.md` (for my own use next session). |
 
 **Open queue priority:** white chains not yet at a basic goal → grey leaves not yet extended → unchecked boxes → regular actions not yet charted → notes flagged for follow-up.
 

@@ -20,7 +20,10 @@ Do not read personal notes/transcripts, journaling, IFS notes or other vault mat
 
 **Check-in (1–2 min).** One question about state and energy. If he reports an acute crisis, or that introspection is setting off self-directed negativity that's hard to stop, don't chart today: say so plainly and end. Otherwise continue.
 
-**First session only, or if `calibration.calibrated_on` is null: calibration (10–15 min).** Walk him through the object test, the name test and the sitting/standing pairs from protocol §1, one at a time. Ask him to say statements aloud. Record in `calibration`: the intention phrase that works, the match and clash signals he notices, and the date. Then go to a thread with the remaining time.
+**First session only, or if `calibration.calibrated_on` is null: intro + calibration (10–15 min).**
+1. Give a brief, plain-language intro (3–4 short bullets): what belief charting maps (the consciously accessible goal system, not therapy or fixing), what belief reporting is (separating *actual expected beliefs* from *endorsements*), the basic chart pieces (white planned chains → basic goals, grey `[can't]` chains), and the 30-minute shape.
+2. Ask quick setup questions: typing vs. dictation (dictation is preferred—faster and catches vocal hesitancy), comfort using one-letter codes (`m` / `c` / `n` / `x`) once calibrated, preferred session length (default 30 min), and whether to start with a specific regular action.
+3. Walk the chartee through the object test, the name test, and the sitting/standing pairs from protocol §1, one at a time. Ask them to say statements aloud. Record in `calibration`: the intention phrase that works, the match and clash signals noticed, and the date. Then go to a thread with the remaining time.
 
 **Stability check (2–3 min, later sessions).** Pick 2–3 boxes from the last session. Ask him to re-report each verbatim. Append to each node's `history`. A change goes in the log; don't comment on it beyond asking whether anything happened in between.
 
@@ -36,7 +39,7 @@ Saving batches:
 **Close (last 5 min).**
 1. Read back the boxes added today as a short outline.
 2. Ask if any wording is off; fix it.
-3. Run `python3 projects/belief-chart/render.py` and `python3 projects/belief-chart/visualize.py` to regenerate the Obsidian canvas and Leverage-style SVG/HTML.
+3. Run `python3 projects/belief-chart/render.py` and `python3 projects/belief-chart/visualize.py` to regenerate the Obsidian canvas and Leverage-style SVG/HTML. Also render an inline **Leverage-style Mermaid `flowchart TD`** right in your closing reply (with `classDef` styles for white actions/goals, gold basic goals, light-grey `[can't]` boxes, dashed borders for mixed `±` boxes, yellow notes, dashed `-.->|without|` sidelines, and `==>|analytic|` flips; quote every label containing punctuation) so the chartee can immediately see the updated map without leaving chat.
 4. Write `projects/belief-chart/sessions/YYYY-MM-DD.md` (template below).
 5. Add anything unfinished to `open` in `chart.json` (via `add.py open --add ...`).
 6. Append 3–5 concise reflection bullets for yourself to `projects/belief-chart/interviewer-notes.md` under `## 5. Session Reflections`.
